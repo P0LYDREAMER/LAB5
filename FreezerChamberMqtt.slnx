@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FreezerChamberLibrary/FreezerChamberLibrary.csproj" Id="4dcff03f-4221-4d23-8f27-4ed6d49e3301" />
+  <Project Path="FreezerChamberMqtt/FreezerChamberMqtt.csproj" />
+</Solution>
